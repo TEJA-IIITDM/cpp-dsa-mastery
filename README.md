@@ -255,6 +255,7 @@ Welcome to my central repository for Data Structures and Algorithms (DSA) prepar
 | 214 | 18-11-2026 | [queue using array](https://github.com/TEJA-IIITDM/cpp-dsa-mastery/blob/main/09-Stack-Queues/214_queue_using_array.cpp) | self pratice | easy | Circular Array Indexing — modulo pointer increments with currSize tracking in O(1) time O(N) space | 09-Stack-Queues/214_queue_using_array.cpp|
 | 215 | 19-11-2026 | [stack using queue](https://github.com/TEJA-IIITDM/cpp-dsa-mastery/blob/main/09-Stack-Queues/215_stack_using_queue.cpp) | Leetcode | easy | Single Queue Rotation — rotating N elements on push for O(1) pop/top in O(N) time O(N) space | 09-Stack-Queues/215_stack_using_queue.cpp|
 | 216 | 11-12-2026 | [queue using stack](https://github.com/TEJA-IIITDM/cpp-dsa-mastery/blob/main/09-Stack-Queues/216_queue_using_stack.cpp) | Leetcode | easy | Two-Stack Lazy Transfer — pouring input stack into output stack only when empty in amortized O(1) time O(N) space | 09-Stack-Queues/216_queue_using_stack.cpp|
+| 217 | 11-12-2026 | [stack using linkedlist](https://github.com/TEJA-IIITDM/cpp-dsa-mastery/blob/main/09-Stack-Queues/217_stack_using_linkedlist.cpp) | self pratice | easy | Singly Linked List Head Insertion — O(1) push, pop, and top via dynamic head pointer in O(1) time O(N) space | 09-Stack-Queues/217_stack_using_linkedlist.cpp|
 ---
 
 ## 💻 Tech Stack
