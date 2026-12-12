@@ -257,6 +257,7 @@ Welcome to my central repository for Data Structures and Algorithms (DSA) prepar
 | 216 | 11-12-2026 | [queue using stack](https://github.com/TEJA-IIITDM/cpp-dsa-mastery/blob/main/09-Stack-Queues/216_queue_using_stack.cpp) | Leetcode | easy | Two-Stack Lazy Transfer — pouring input stack into output stack only when empty in amortized O(1) time O(N) space | 09-Stack-Queues/216_queue_using_stack.cpp|
 | 217 | 11-12-2026 | [stack using linkedlist](https://github.com/TEJA-IIITDM/cpp-dsa-mastery/blob/main/09-Stack-Queues/217_stack_using_linkedlist.cpp) | self pratice | easy | Singly Linked List Head Insertion — O(1) push, pop, and top via dynamic head pointer in O(1) time O(N) space | 09-Stack-Queues/217_stack_using_linkedlist.cpp|
 | 218 | 11-12-2026 | [valid parenthesis](https://github.com/TEJA-IIITDM/cpp-dsa-mastery/blob/main/09-Stack-Queues/218_valid_parenthesis.cpp) | Leetcode | easy | Stack Bracket Matching — LIFO validation of nested opening and closing brackets in O(N) time O(N) space | 09-Stack-Queues/218_valid_parenthesis.cpp|
+| 219 | 12-12-2026 | [min stack](https://github.com/TEJA-IIITDM/cpp-dsa-mastery/blob/main/09-Stack-Queues/219_min_stack.cpp) | Leetcode | medium | Pair Stack State Tracking — storing {val, minSoFar} at each node for O(1) getMin in O(1) time O(N) space | 09-Stack-Queues/219_min_stack.cpp|
 ---
 
 ## 💻 Tech Stack
