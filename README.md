@@ -259,6 +259,7 @@ Welcome to my central repository for Data Structures and Algorithms (DSA) prepar
 | 218 | 11-12-2026 | [valid parenthesis](https://github.com/TEJA-IIITDM/cpp-dsa-mastery/blob/main/09-Stack-Queues/218_valid_parenthesis.cpp) | Leetcode | easy | Stack Bracket Matching — LIFO validation of nested opening and closing brackets in O(N) time O(N) space | 09-Stack-Queues/218_valid_parenthesis.cpp|
 | 219 | 12-12-2026 | [min stack](https://github.com/TEJA-IIITDM/cpp-dsa-mastery/blob/main/09-Stack-Queues/219_min_stack.cpp) | Leetcode | medium | Pair Stack State Tracking — storing {val, minSoFar} at each node for O(1) getMin in O(1) time O(N) space | 09-Stack-Queues/219_min_stack.cpp|
 | 220 | 14-12-2026 | [next greater element](https://github.com/TEJA-IIITDM/cpp-dsa-mastery/blob/main/09-Stack-Queues/220_next_greater_element.cpp) | Leetcode | easy | Monotonic Decreasing Stack — right-to-left scan with hash map lookup in O(N + M) time O(M) space | 09-Stack-Queues/220_next_greater_element.cpp|
+| 221 | 14-12-2026 | [next greater element ii](https://github.com/TEJA-IIITDM/cpp-dsa-mastery/blob/main/09-Stack-Queues/221_next_greater_element_ii.cpp) | Leetcode | medium | Circular Monotonic Stack — preloading wrap-around elements for O(N) next greater lookup in O(N) time O(N) space | 09-Stack-Queues/221_next_greater_element_ii.cpp|
 ---
 
 ## 💻 Tech Stack
