@@ -261,6 +261,7 @@ Welcome to my central repository for Data Structures and Algorithms (DSA) prepar
 | 220 | 14-12-2026 | [next greater element](https://github.com/TEJA-IIITDM/cpp-dsa-mastery/blob/main/09-Stack-Queues/220_next_greater_element.cpp) | Leetcode | easy | Monotonic Decreasing Stack — right-to-left scan with hash map lookup in O(N + M) time O(M) space | 09-Stack-Queues/220_next_greater_element.cpp|
 | 221 | 14-12-2026 | [next greater element ii](https://github.com/TEJA-IIITDM/cpp-dsa-mastery/blob/main/09-Stack-Queues/221_next_greater_element_ii.cpp) | Leetcode | medium | Circular Monotonic Stack — preloading wrap-around elements for O(N) next greater lookup in O(N) time O(N) space | 09-Stack-Queues/221_next_greater_element_ii.cpp|
 | 222 | 14-12-2026 | [next smaller element](https://github.com/TEJA-IIITDM/cpp-dsa-mastery/blob/main/09-Stack-Queues/222_next_smaller_element.cpp) | self pratice | easy | Monotonic Increasing Stack — right-to-left scan popping larger/equal elements in O(N) time O(N) space | 09-Stack-Queues/222_next_smaller_element.cpp|
+| 223 | 17-12-2026 | [number of nge's](https://github.com/TEJA-IIITDM/cpp-dsa-mastery/blob/main/09-Stack-Queues/223_number_of_nge's.cpp) | self pratice | medium | Merge Sort Index-Pair Counting — accumulating strictly greater right-half elements in O(N log N + Q) time O(N) space | 09-Stack-Queues/223_number_of_nge's.cpp|
 ---
 
 ## 💻 Tech Stack
