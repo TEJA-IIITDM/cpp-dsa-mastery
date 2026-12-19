@@ -263,6 +263,7 @@ Welcome to my central repository for Data Structures and Algorithms (DSA) prepar
 | 222 | 14-12-2026 | [next smaller element](https://github.com/TEJA-IIITDM/cpp-dsa-mastery/blob/main/09-Stack-Queues/222_next_smaller_element.cpp) | self pratice | easy | Monotonic Increasing Stack — right-to-left scan popping larger/equal elements in O(N) time O(N) space | 09-Stack-Queues/222_next_smaller_element.cpp|
 | 223 | 17-12-2026 | [number of nge's](https://github.com/TEJA-IIITDM/cpp-dsa-mastery/blob/main/09-Stack-Queues/223_number_of_nge's.cpp) | self pratice | medium | Merge Sort Index-Pair Counting — accumulating strictly greater right-half elements in O(N log N + Q) time O(N) space | 09-Stack-Queues/223_number_of_nge's.cpp|
 | 224 | 18-12-2026 | [sum of subarray mins](https://github.com/TEJA-IIITDM/cpp-dsa-mastery/blob/main/09-Stack-Queues/224_sum_of_subarray_mins.cpp) | Leetcode | medium | Index-Based NSE/PSE Contribution — asymmetric >= and > checks to prevent duplicate overcounting in O(N) time O(N) space | 09-Stack-Queues/224_sum_of_subarray_mins.cpp|
+| 225 | 19-12-2026 | [asteriod collision](https://github.com/TEJA-IIITDM/cpp-dsa-mastery/blob/main/09-Stack-Queues/225_asteriod_collision.cpp) | Leetcode | medium | Vector-as-Stack Simulation — resolving opposing directional collisions in O(N) time O(N) space | 09-Stack-Queues/225_asteriod_collision.cpp|
 ---
 
 ## 💻 Tech Stack
